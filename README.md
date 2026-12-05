@@ -12,6 +12,7 @@ Features
 - Return books
 - Manage issue and due dates
 - Calculate late return fines
+- Library statistics 
 
 Python Concepts Used
 
